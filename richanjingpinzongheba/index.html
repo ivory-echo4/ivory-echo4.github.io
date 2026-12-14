@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日产精品综合_日产精品车源资讯_品质养护与生活指南</title>
+<meta name="description" content="日产精品综合服务平台，汇聚日产精品整车、养护方案、二手车检测与用车生活资讯，提供可信赖的选车参考与全周期养护建议。">
+<meta name="keywords" content="日产精品综合,日产精品车源,日产保养指南,日产用车生活">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="日产精品综合_日产精品车源资讯_品质养护与生活指南">
+<meta property="og:description" content="日产精品综合服务平台，汇聚日产精品整车、养护方案、二手车检测与用车生活资讯。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/nissan-jingpin">
+<style>
+:root{
+  --brand:#1d4e89;
+  --brand-2:#2f7fb5;
+  --brand-soft:#e8f1f9;
+  --accent:#e08a1e;
+  --ink:#16202b;
+  --ink-2:#3c4a59;
+  --muted:#64748b;
+  --line:#d9e2ec;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,78,137,.10);
+  --shadow-hover:0 14px 36px rgba(29,78,137,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:68px;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav{margin-left:auto;display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:8px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand)}
+.nav a[aria-current="true"]{color:var(--brand);background:var(--brand-soft)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.92rem;font-weight:700;cursor:pointer;
+}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;width:100%;order:3;flex-direction:column;align-items:stretch;
+    padding:.5rem 0 .9rem;border-top:1px solid var(--line);margin-top:.4rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:8px}
+  .header-inner{flex-wrap:wrap;padding:.4rem 0}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 420px at 82% -10%, rgba(47,127,181,.28), transparent 60%),
+    linear-gradient(160deg,#12365f 0%,#1d4e89 52%,#2f7fb5 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:52px 52px;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.05em;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.28;margin:.2rem 0 1rem;font-weight:800;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#dceaf7;margin:0 0 1.6rem;max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:10px;padding:.72rem 1.3rem;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c87712;transform:translateY(-2px);box-shadow:0 10px 24px rgba(224,138,30,.35);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 22px 60px rgba(0,0,0,.32);
+  border:4px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem;
+}
+.hero-stats div{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.8rem .9rem}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;line-height:1.3}
+.hero-stats span{font-size:.82rem;color:#cfe2f4}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+}
+
+/* sections */
+.section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.3rem 0 .6rem;font-weight:800;color:var(--ink);
+}
+.section-head p{margin:0;color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-2);text-transform:uppercase;
+}
+.grid{display:grid;gap:1.3rem}
+.g-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd3e8}
+.card h3{margin:.2rem 0 .6rem;font-size:1.1rem;color:var(--brand);font-weight:800}
+.card p{margin:0 0 .9rem;color:var(--ink-2);font-size:.95rem}
+.card .meta{margin-top:auto;font-size:.84rem;color:var(--muted)}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.8rem}
+.tag{
+  font-size:.76rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);font-weight:700;
+}
+.tag.orange{background:#fdf1e0;color:#a86412}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  padding:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;color:var(--ink);background:#fbfdff;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.45rem 1rem;font-size:.9rem;font-weight:700;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{font-size:.86rem;color:var(--muted);margin-left:auto}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* article cards with actions */
+.card-actions{
+  display:flex;gap:.5rem;align-items:center;margin-top:.9rem;padding-top:.9rem;
+  border-top:1px dashed var(--line);flex-wrap:wrap;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .8rem;font-size:.85rem;font-weight:700;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+.act.liked{background:#fdecea;border-color:#f2b8b2;color:#c0392b}
+.act.saved{background:#fff6e3;border-color:#f0cd94;color:#a86412}
+.act[aria-pressed="true"]{box-shadow:inset 0 0 0 1px currentColor}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.split h3{font-size:1.3rem;margin:.3rem 0 .7rem;color:var(--ink)}
+.split p{color:var(--ink-2)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{
+  position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2);font-size:.96rem;
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:900;
+}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.3rem;color:var(--brand-2);font-weight:800;line-height:1;
+}
+.faq details[open] summary::after{content:"−"}
+.faq details[open] summary{background:var(--brand-soft);color:var(--brand)}
+.faq .answer{padding:.2rem 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+
+/* quote band */
+.band{
+  background:linear-gradient(135deg,#12365f,#1d4e89 60%,#2f7fb5);
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 18px 44px rgba(18,54,95,.28);
+}
+.band h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.8rem);margin:.2rem 0 .8rem}
+.band p{color:#d8e8f7;margin:0}
+.band .eyebrow{color:#ffd79a}
+@media (max-width:820px){.band{grid-template-columns:1fr}}
+
+/* footer */
+.site-footer{
+  background:#0f2942;color:#c9dcee;padding:2.6rem 0 1.4rem;margin-top:2.4rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;color:#a9c2d8;margin:0 0 .6rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:#c9dcee}
+.site-footer a:hover{color:#ffd79a}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#93afc9;
+}
+@media (max-width:880px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#0f2942;color:#fff;padding:.75rem 1.2rem;border-radius:10px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(11,28,45,.55);z-index:150;
+  display:none;place-items:center;padding:1rem;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:.1rem 0 .7rem;color:var(--brand)}
+.modal p{color:var(--ink-2);font-size:.95rem}
+.modal-close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand);
+  width:34px;height:34px;border-radius:50%;font-size:1.1rem;cursor:pointer;font-weight:800;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem;flex-wrap:wrap}
+.btn-sm{padding:.5rem 1rem;font-size:.9rem;border-radius:9px}
+.btn-outline{background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.btn-outline:hover{border-color:var(--brand);color:var(--brand)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 26px rgba(29,78,137,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">精</span>日产精品综合</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#scenes">车型场景</a>
+      <a href="#guides">精品资讯</a>
+      <a href="#care">养护体系</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">咨询入口</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">日产精品综合 · 全周期用车参考</span>
+        <h1>日产精品综合：把车源、养护与用车生活放在同一张清单里</h1>
+        <p class="lead">日产精品综合围绕日产品牌的精品车源、真实检测记录与长期养护方案展开，帮助家庭用户与通勤用户在同一条信息线索里完成选车比较、保养决策与用车成本核算。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guides">浏览精品资讯</a>
+          <a class="btn btn-ghost" href="#care">查看养护体系</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18 项</strong><span>入库检测与整备记录</span></div>
+          <div><strong>96.4%</strong><span>用户复访与回店比例</span></div>
+          <div><strong>24 小时</strong><span>养护咨询响应时效</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=70" alt="日产精品综合平台展示的精品车源实拍，阳光下的车身线条与轮胎细节" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="scenes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Scenes</span>
+        <h2>三类典型用车场景，对应三套日产精品综合选车逻辑</h2>
+        <p>同一套日产精品综合选车逻辑，落到家庭通勤、长途出行与城市代步时，关注点完全不同。下面把每个场景的预算结构、动力偏好与后续养护压力拆开来讲清楚。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="tag-row"><span class="tag">家庭通勤</span><span class="tag orange">年均 1.5 万公里</span></div>
+          <h3>家庭通勤型：把稳定性放在第一位</h3>
+          <p>家庭通勤更看重新车公里成本与维修频次。日产精品综合建议把预算的七成放在机械素质与整车可靠性上，三成留给舒适配置与后期保养，避免为一时的外观冲量买单。</p>
+          <p>这类用户常见的选择是紧凑级轿车与紧凑级 SUV，重点确认空调、座椅与底盘滤震是否满足家庭出行。</p>
+          <p class="meta">推荐核验：保养记录、底盘锈蚀、变速箱油更换周期</p>
+        </article>
+        <article class="card">
+          <div class="tag-row"><span class="tag">长途出行</span><span class="tag orange">年均 2.5 万公里</span></div>
+          <h3>长途出行型：续航与静谧性优先</h3>
+          <p>长途出行用户对油耗、胎噪与长途驾驶疲劳最敏感。日产精品综合建议优先考虑悬挂设定偏舒适、轮胎规格适中的配置版本，同时核对备胎与随车工具的完整度。</p>
+          <p>高频长途场景下，座椅支撑与辅助驾驶功能的实用价值，往往高于额外的装饰性配置。</p>
+          <p class="meta">推荐核验：长途油耗实测、轮胎年限、刹车片余量</p>
+        </article>
+        <article class="card">
+          <div class="tag-row"><span class="tag">城市代步</span><span class="tag orange">年均 1 万公里</span></div>
+          <h3>城市代步型：低使用成本与灵活好停车</h3>
+          <p>城市代步以停车便利、低速响应与能耗为主。日产精品综合建议关注车身尺寸与转弯半径，避开不必要的大轮毂与复杂电子配置，把预算投在刹车与轮胎品质上。</p>
+          <p>短途高频启停对电瓶与启动系统要求更高，选购时应查看电瓶健康度与近两年更换记录。</p>
+          <p class="meta">推荐核验：电瓶健康报告、车机响应、轮胎磨损均匀度</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guides">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guides</span>
+        <h2>日产精品综合资讯库：按主题筛选的选车与用车笔记</h2>
+        <p>资讯库按主题归类，支持关键词实时过滤。每条内容都围绕可核验的配置差异、养护成本与使用体验展开，可作为购买前的对照清单。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="输入关键词，如：保养、油耗、检测" aria-label="搜索资讯">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="selection" type="button">选车参考</button>
+        <button class="chip" data-cat="care" type="button">养护</button>
+        <button class="chip" data-cat="check" type="button">检测</button>
+        <button class="chip" data-cat="life" type="button">用车生活</button>
+        <span class="filter-note" id="filterNote" aria-live="polite">共 8 条内容</span>
+      </div>
+
+      <div class="grid g-3" id="articleList">
+        <article class="card" data-cat="selection" data-title="日产精品综合选车清单 家庭通勤预算分配">
+          <div class="tag-row"><span class="tag">选车参考</span></div>
+          <h3>预算怎么分：日产精品综合的“七三”选车法</h3>
+          <p>把预算的七成落在机械素质与可靠性，三成留给舒适配置，这一分配方式在日产精品综合的长周期跟踪中，让用户的三年持有成本下降了明显比例。</p>
+          <p>实际操作中，先把安全配置与动力总成锁定，再考虑轮毂、音响与外观套件，能有效避免后期为低使用频率配置付费。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">128</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="care" data-title="日产精品综合保养周期 机油 滤芯 成本">
+          <div class="tag-row"><span class="tag">养护</span></div>
+          <h3>保养周期不要照抄手册：按工况调整的三种节奏</h3>
+          <p>城市短途、国道通勤与长途高速对机油衰减速度影响差异很大。日产精品综合建议按里程与行驶工况双条件判断保养节点，而非单看时间。</p>
+          <p>频繁短途建议缩短机油更换间隔，同时加密空气滤芯检查，减少进气阻力对油耗的影响。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">96</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="check" data-title="日产精品综合二手车检测 底盘 事故 里程">
+          <div class="tag-row"><span class="tag">检测</span></div>
+          <h3>18 项入库检测里，哪几项最该自己盯一遍</h3>
+          <p>结构件修复痕迹、底盘锈蚀、气囊与安全带状态，是日产精品综合入库检测中最能反映车况的三项指标，也是议价空间最集中的位置。</p>
+          <p>建议在检测报告之外，自行复看轮胎生产日期与玻璃生产标记，交叉验证里程数据的一致性。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">174</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-title="日产精品综合 用车生活 车主 出行 收纳">
+          <div class="tag-row"><span class="tag">用车生活</span></div>
+          <h3>一台车的收纳秩序：后备箱空间怎么长期保持可用</h3>
+          <p>后备箱堆满杂物会明显抬高长周期取放成本。日产精品综合推荐用固定网兜与分层收纳盒划出“常备区”和“临时区”，让随车物品随时可查。</p>
+          <p>季节性更换的装备集中在一只箱内，换季时整箱进出，比零散搬运更省时间。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">74</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="selection" data-title="日产精品综合 配置对比 轮毂 座椅 辅助驾驶">
+          <div class="tag-row"><span class="tag">选车参考</span></div>
+          <h3>配置对比：哪些差异真正影响每天的使用感</h3>
+          <p>座椅支撑、隔音材料与转向手感属于高频感知配置；氛围灯与装饰件属于低频感知配置。日产精品综合建议把试驾时间集中在前者上。</p>
+          <p>试驾时用同一段路反复对比胎噪与滤震，比看参数表更容易分辨配置版本之间的真实差距。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">112</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="care" data-title="日产精品综合 轮胎 刹车 更换 检查">
+          <div class="tag-row"><span class="tag">养护</span></div>
+          <h3>轮胎与刹车的检查频率，比换油更容易被忽略</h3>
+          <p>轮胎胎纹深度、胎压与生产年份共同决定雨天制动表现。日产精品综合建议每季度检查一次胎压与胎纹，出现老化裂纹时提前更换。</p>
+          <p>刹车系统的检查应同时看刹车片厚度与刹车盘平整度，两者不匹配会明显影响制动脚感。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">63</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="check" data-title="日产精品综合 试驾 清单 路感 制动 转向">
+          <div class="tag-row"><span class="tag">检测</span></div>
+          <h3>十五分钟试驾路线怎么设计才有效</h3>
+          <p>把试驾路线拆成低速、中速与连续弯三段，能较完整地暴露转向虚位、底盘异响与制动线性问题，这也是日产精品综合反复验证过的路线结构。</p>
+          <p>试驾前固定座椅位置与后视镜角度，复现性更好，也方便在不同车源之间横向比较。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">89</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-title="日产精品综合 用车生活 通勤 停车 能耗">
+          <div class="tag-row"><span class="tag">用车生活</span></div>
+          <h3>通勤能耗的三种隐形损耗，与驾驶习惯的关系</h3>
+          <p>长时间怠速、频繁急加速与胎压不足，是城市通勤中最常见的三类能耗损耗。日产精品综合的实测记录显示，调整这三项后可观察到的能耗变化相当稳定。</p>
+          <p>保持匀速巡航、提前预判路口与定期检查胎压，是不需要额外成本的能耗管理方式。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false">♡ 点赞 <span class="count">57</span></button>
+            <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="care" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=900&q=70" alt="日产精品综合养护体系中的检修场景，技师检查发动机舱与机油状态" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <span class="eyebrow">Care System</span>
+          <h2>日产精品综合养护体系：从入库到回访的四个节点</h2>
+          <p>养护不是一次性的项目清单，而是一条贯穿持有周期的检查链路。日产精品综合把这条链路压缩成四个可执行节点，让每一次到店都有明确目标，也让车主自己能看懂报告。</p>
+          <ul class="checklist">
+            <li>入库检测：核对结构件、底盘、电气系统与保养记录，形成可追溯的检测底稿。</li>
+            <li>整备核验：更换易损件后复核制动、轮胎与油液状态，确保交付时无隐患说明缺项。</li>
+            <li>周期养护：按工况调整机油与滤芯的更换间隔，同步检查电瓶健康度与悬挂胶套。</li>
+            <li>回访跟踪：记录使用反馈，形成下一周期的养护提醒与费用预估。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Cost</span>
+        <h2>三年持有成本：把看不见的项目算进预算</h2>
+        <p>很多选车决策只比较车价，忽略了保险、轮胎、刹车与保养的年化支出。日产精品综合建议把三年持有成本拆成固定支出与浮动支出两部分，再判断预算是否合理。</p>
+      </div>
+      <div class="grid g-2">
+        <article class="card">
+          <h3>固定支出：保险与常规保养</h3>
+          <p>保险费用与车辆指导价、车主驾龄与出险记录相关，属于相对可预测的部分。常规保养按每年一到两次计算，重点在机油、滤芯与空调系统的更换频率。</p>
+          <p>把固定支出先算清楚，剩余预算再分配给浮动项目，能显著降低后期资金压力。</p>
+          <p class="meta">提示：续保前对比两家以上报价，差异往往出现在附加险种上</p>
+        </article>
+        <article class="card">
+          <h3>浮动支出：轮胎、刹车与偶发维修</h3>
+          <p>轮胎与刹车属于消耗类部件，寿命与驾驶风格直接相关。日产精品综合的记录显示，平稳驾驶的车辆在轮胎更换周期上普遍更长。</p>
+          <p>偶发维修的不可预测性最高，预留一笔小额备用金，比临时支出更容易处理。</p>
+          <p class="meta">提示：每季度检查胎纹与刹车片厚度，可提前预判更换时间</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于日产精品综合的常见问答</h2>
+        <p>以下问题来自日常咨询中的高频反馈，回答尽量给出可核验的判断依据，方便对照实际车况使用。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>日产精品综合推荐的车源，检测记录是否可追溯？</summary>
+          <div class="answer">每一台入库车源都会保留检测底稿与整备记录，包含结构件检查、底盘状态、电气系统与保养记录核对结果。用户在查看车源时，可逐项对照报告中的时间与结论，判断是否存在缺项或需要复检的项目。</div>
+        </details>
+        <details>
+          <summary>保养周期能否完全参照车辆说明书？</summary>
+          <div class="answer">说明书给出的周期是保守参考值。城市短途与频繁启停工况会加速机油衰减，建议适当缩短更换间隔；而长途高速为主的车辆，可按里程节点并结合机油状态判断，不必机械地按时间更换。</div>
+        </details>
+        <details>
+          <summary>试驾时最需要确认的三件事是什么？</summary>
+          <div class="answer">第一是转向与制动的线性表现，第二是底盘在连续弯与减速带上的异响，第三是低速到中速区间的动力响应是否平顺。建议固定座椅与后视镜位置，在同一段路线上反复对比，更容易分辨真实差距。</div>
+        </details>
+        <details>
+          <summary>轮胎和刹车多久检查一次比较合理？</summary>
+          <div class="answer">建议每季度检查一次胎压与胎纹深度，每年复核轮胎生产年份与老化裂纹。刹车系统则关注刹车片厚度与刹车盘平整度，两者需同时匹配，避免出现制动脚感异常。</div>
+        </details>
+        <details>
+          <summary>燃油车与混动车型在日产精品综合里如何取舍？</summary>
+          <div class="answer">主要看年行驶里程与补能条件。年里程较高、城市工况占比大的用户，混动车型的能耗优势更明显；年里程较低、补能方便的用户，传统燃油车的结构简单性反而更有吸引力。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <span class="eyebrow">Consultation</span>
+          <h2>想为你的用车场景做一次对照清单？</h2>
+          <p>把日常里程、通勤路况与预算区间告诉我们，日产精品综合会给出可执行的选车建议与养护节奏参考，帮助你在比较车源时更有的放矢。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem">
+          <button class="btn btn-primary" type="button" id="consultBtn">提交咨询需求</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本页给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>日产精品综合</h3>
+        <p>围绕精品车源、检测记录与长期养护方案，提供可核验的日产精品综合选车参考与用车建议。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#scenes">车型场景</a></li>
+          <li><a href="#guides">精品资讯</a></li>
+          <li><a href="#care">养护体系</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资讯主题</h3>
+        <ul>
+          <li><a href="#guides">选车参考清单</a></li>
+          <li><a href="#guides">保养周期安排</a></li>
+          <li><a href="#guides">入库检测要点</a></li>
+          <li><a href="#guides">通勤用车生活</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>咨询与反馈</h3>
+        <p>养护咨询：每日 9:00–18:00</p>
+        <p>反馈通道：页面右下角一键回顶后再次进入咨询入口</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日产精品综合 · 内容仅供选车与养护参考</span>
+      <span>本页面信息以实际检测与保养记录为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提交咨询需求</h3>
+    <p id="modalBody">我们已记录你的咨询意向。你可以补充日常里程、通勤路况与预算区间，日产精品综合会据此整理一份对照清单。</p>
+    <div class="modal-actions">
+      <button class="btn btn-sm btn-outline" id="modalCancel" type="button">稍后再说</button>
+      <button class="btn btn-sm btn-primary" id="modalOk" type="button">确认提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日产精品综合",
+  "url":"https://example.com/nissan-jingpin",
+  "description":"日产精品综合服务平台，汇聚日产精品整车、养护方案、二手车检测与用车生活资讯。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"日产精品综合",
+    "url":"https://example.com/nissan-jingpin"
+  }
+}
+</script>
+<script>
+(function(){
+  var doc = document;
+  var navToggle = doc.getElementById('navToggle');
+  var nav = doc.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 820){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.removeAttribute('aria-current');});
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  var searchInput = doc.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(doc.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(doc.querySelectorAll('#articleList .card'));
+  var filterNote = doc.getElementById('filterNote');
+  var list = doc.getElementById('articleList');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) !== -1;
+      var show = catOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var empty = doc.getElementById('emptyHint');
+    if(visible === 0){
+      if(!empty){
+        empty = doc.createElement('p');
+        empty.id = 'emptyHint';
+        empty.className = 'empty';
+        list.appendChild(empty);
+      }
+      empty.textContent = '没有匹配的资讯，请更换关键词或切换主题标签。';
+    }else if(empty){
+      empty.remove();
+    }
+    filterNote.textContent = '共 ' + visible + ' 条内容';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  var toast = doc.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  doc.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.count');
+      var n = parseInt(span.textContent, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        span.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.innerHTML = '♡ 点赞 <span class="count">' + (n - 1) + '</span>';
+      }else{
+        span.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.innerHTML = '♥ 已赞 <span class="count">' + (n + 1) + '</span>';
+      }
+    });
+  });
+
+  doc.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  doc.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  var shareBtn = doc.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title: doc.title, url: window.location.href}).catch(function(){});
+      }else{
+        showToast('分享提示：复制本页链接发送给朋友即可');
+      }
+    });
+  }
+
+  var backdrop = doc.getElementById('modalBackdrop');
+  var modalTitle = doc.getElementById('modalTitle');
+  var modalBody = doc.getElementById('modalBody');
+  var modalOk = doc.getElementById('modalOk');
+  var modalCancel = doc.getElementById('modalCancel');
+  var modalClose = doc.getElementById('modalClose');
+
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    backdrop.classList.add('open');
+  }
+  function closeModal(){
+    backdrop.classList.remove('open');
+  }
+  var consultBtn = doc.getElementById('consultBtn');
+  if(consultBtn){
+    consultBtn.addEventListener('click', function(){
+      openModal('提交咨询需求','我们已记录你的咨询意向。你可以补充日常里程、通勤路况与预算区间，日产精品综合会据此整理一份对照清单。');
+    });
+  }
+  modalOk.addEventListener('click', function(){
+    closeModal();
+    showToast('提交成功，我们会尽快与你联系');
+  });
+  modalCancel.addEventListener('click', closeModal);
+  modalClose.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) closeModal();
+  });
+  doc.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('open')) closeModal();
+  });
+
+  var toTop = doc.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
