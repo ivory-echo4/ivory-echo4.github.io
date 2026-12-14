@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>夕阳老根_夕阳老根盆景苗木_老桩造型树</title>
+<meta name="description" content="夕阳老根专注老桩盆景苗木培育与造型，提供黑松、黄杨、榆树等多品种夕阳老根素材，附养护指南与上门造型服务。">
+<meta name="keywords" content="夕阳老根,老桩盆景,夕阳老根苗木,造型树,庭院老桩">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="夕阳老根_夕阳老根盆景苗木_老桩造型树">
+<meta property="og:description" content="夕阳老根专注老桩盆景苗木培育与造型，提供黑松、黄杨、榆树等多品种夕阳老根素材，附养护指南与上门造型服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d50;          /* 深松绿 */
+  --brand-2:#c98a3c;        /* 夕照琥珀 */
+  --brand-3:#7fa99b;        /* 淡苔绿 */
+  --ink:#1d2422;            /* 主文字 */
+  --ink-2:#4a5652;          /* 次文字 */
+  --line:#dfe5e2;           /* 分隔线 */
+  --bg:#f4f7f5;             /* 页面底 */
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,36,34,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:4px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.3px;}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto;}
+.section{padding:clamp(2.6rem,5vw,4.4rem) 0;}
+.section:nth-of-type(even){background:#eef3f0;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand-2);font-weight:700;margin-bottom:.5rem;
+}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.06em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),#e8b463);
+  box-shadow:0 0 0 4px rgba(201,138,60,.15);
+}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;flex-direction:column;justify-content:center;gap:4px;
+  width:42px;height:42px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;
+}
+.nav-toggle span{display:block;height:2px;width:20px;margin-inline:auto;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.site-nav{width:100%;}
+.site-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.2rem;flex-wrap:wrap;}
+.site-nav a{
+  display:block;padding:.55rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:#e6efe9;color:var(--brand);text-decoration:none;}
+.site-nav a.active{background:var(--brand);color:#fff;}
+.header-cta{
+  display:none;background:var(--brand);color:#fff;padding:.55rem 1.05rem;border-radius:999px;
+  font-size:.9rem;font-weight:700;white-space:nowrap;
+}
+.header-cta:hover{background:#254b40;text-decoration:none;}
+
+@media (max-width:900px){
+  .site-nav{display:none;padding:.4rem 0 1rem;border-top:1px solid var(--line);margin-top:.4rem;}
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.15rem;}
+  .site-nav a{padding:.75rem .6rem;}
+  .header-inner{flex-wrap:wrap;padding-top:.6rem;padding-bottom:.6rem;}
+}
+@media (min-width:901px){
+  .nav-toggle{display:none;}
+  .site-nav{width:auto;margin-left:auto;}
+  .header-cta{display:inline-block;}
+  .header-inner{flex-wrap:nowrap;}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    linear-gradient(115deg,rgba(24,46,40,.92) 0%,rgba(47,93,80,.86) 46%,rgba(120,86,40,.72) 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 22%,rgba(232,180,99,.42),transparent 58%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;gap:2rem;align-items:center;
+  padding:clamp(3rem,7vw,5.4rem) 0;
+  grid-template-columns:1fr;
+}
+@media (min-width:900px){
+  .hero-grid{grid-template-columns:1.08fr .92fr;}
+}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.85rem);margin-bottom:.55em;}
+.hero h1 em{font-style:normal;color:#f0c485;}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#e3ece7;max-width:38em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none;}
+.hero-tags li{
+  font-size:.85rem;padding:.32rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1.5px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand-2);color:#20160a;box-shadow:0 8px 20px rgba(201,138,60,.35);}
+.btn-primary:hover{background:#d99b4f;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 24px 50px rgba(0,0,0,.32);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+@media (max-width:899px){.hero-figure{max-width:520px;margin-inline:auto;}}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+}
+@media (min-width:768px){.stats{grid-template-columns:repeat(4,1fr);}}
+.stat{background:#fff;padding:1.3rem 1.1rem;text-align:center;}
+.stat b{display:block;font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand);letter-spacing:.02em;}
+.stat span{font-size:.86rem;color:var(--ink-2);}
+
+/* 通用卡片网格 */
+.grid{display:grid;gap:1.4rem;grid-template-columns:1fr;}
+@media (min-width:640px){.grid-2{grid-template-columns:repeat(2,1fr);}}
+@media (min-width:900px){.grid-3{grid-template-columns:repeat(3,1fr);}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:0 14px 30px rgba(47,93,80,.14);border-color:var(--brand-3);
+}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .45s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:.76rem;font-weight:700;padding:.22rem .65rem;border-radius:999px;
+  border:1px solid rgba(47,93,80,.18);
+}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.45em;}
+.card-body p{font-size:.94rem;color:var(--ink-2);margin-bottom:1rem;}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.75rem;font-size:.85rem;color:var(--ink-2);}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:#f2f6f4;border:1px solid var(--line);
+  color:var(--ink-2);border-radius:999px;padding:.3rem .72rem;font-size:.82rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.like-btn:hover,.fav-btn:hover{background:#e6efe9;color:var(--brand);}
+.like-btn.liked{background:#fdeee0;border-color:#ecc79a;color:#a5621a;}
+.fav-btn.faved{background:#e6efe9;border-color:var(--brand-3);color:var(--brand);}
+
+/* 筛选 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;max-width:340px;}
+.search-box input{
+  flex:1;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand-3);outline:none;box-shadow:0 0 0 3px rgba(127,169,155,.25);}
+.search-box button{
+  padding:.55rem 1.05rem;border-radius:999px;border:1px solid var(--brand);background:var(--brand);
+  color:#fff;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:#254b40;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 品牌介绍双栏 */
+.split{display:grid;gap:2rem;align-items:center;grid-template-columns:1fr;}
+@media (min-width:900px){.split{grid-template-columns:1fr 1fr;gap:2.6rem;}}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.split-media img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+.fact-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.75rem;}
+.fact-list li{
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2);
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem .95rem;
+}
+.fact-list b{color:var(--brand);flex:0 0 auto;}
+
+/* 时间线/流程 */
+.steps{display:grid;gap:1.2rem;grid-template-columns:1fr;counter-reset:step;}
+@media (min-width:768px){.steps{grid-template-columns:repeat(2,1fr);}}
+@media (min-width:1024px){.steps{grid-template-columns:repeat(4,1fr);}}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem 1.3rem;transition:border-color .2s,transform .2s;
+}
+.step:hover{border-color:var(--brand-3);transform:translateY(-3px);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:inline-block;font-size:.82rem;font-weight:800;color:var(--brand-2);
+  letter-spacing:.1em;margin-bottom:.55rem;
+}
+.step h3{font-size:1.05rem;margin-bottom:.4em;}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+/* 养护要点 / FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px;margin-inline:auto;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item.open{border-color:var(--brand-3);box-shadow:0 8px 22px rgba(47,93,80,.1);}
+.faq-q{
+  width:100%;text-align:left;display:flex;align-items:center;gap:.8rem;
+  background:transparent;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;font-family:inherit;
+}
+.faq-q::after{
+  content:"＋";margin-left:auto;color:var(--brand-2);font-size:1.15rem;font-weight:800;
+  transition:transform .22s;
+}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;font-size:.93rem;color:var(--ink-2);}
+.faq-item.open .faq-a{display:block;}
+
+/* 评价 */
+.quotes{display:grid;gap:1.2rem;grid-template-columns:1fr;}
+@media (min-width:820px){.quotes{grid-template-columns:repeat(3,1fr);}}
+.quote{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;display:flex;flex-direction:column;gap:.9rem;
+}
+.quote p{font-size:.95rem;color:var(--ink-2);margin:0;font-style:italic;}
+.quote footer{font-size:.86rem;color:var(--brand);font-weight:700;display:flex;align-items:center;gap:.6rem;}
+.avatar{
+  width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand-3),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+}
+
+/* 联系/订阅 */
+.cta-panel{
+  background:linear-gradient(125deg,#274a40,#3a6a5b 55%,#7a5c31);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;gap:1.6rem;grid-template-columns:1fr;align-items:center;
+  box-shadow:0 18px 42px rgba(33,58,50,.28);
+}
+@media (min-width:900px){.cta-panel{grid-template-columns:1.05fr .95fr;}}
+.cta-panel h2{color:#fff;}
+.cta-panel p{color:#dfeae5;}
+.subscribe{display:flex;flex-wrap:wrap;gap:.7rem;}
+.subscribe input{
+  flex:1 1 200px;padding:.78rem 1.05rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.94rem;
+}
+.subscribe input::placeholder{color:rgba(255,255,255,.72);}
+.subscribe input:focus{outline:none;border-color:#f0c485;box-shadow:0 0 0 3px rgba(240,196,133,.3);}
+.form-msg{font-size:.86rem;color:#f0c485;min-height:1.4em;}
+
+/* 页脚 */
+.site-footer{background:#1c2422;color:#c8d3ce;padding:2.6rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1fr;}
+@media (min-width:768px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr;}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8em;}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9b6b0;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#c8d3ce;}
+.site-footer a:hover{color:#f0c485;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.84rem;color:#8d9b95;
+}
+
+/* 浮动按钮 + Toast */
+.float-bar{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.55rem;z-index:70;}
+.float-btn{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);
+  font-size:1rem;font-weight:800;cursor:pointer;box-shadow:var(--shadow);
+  display:grid;place-items:center;transition:transform .2s,background .2s,color .2s;
+}
+.float-btn:hover{transform:translateY(-3px);background:var(--brand);color:#fff;}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s;}
+#toTop.show{opacity:1;pointer-events:auto;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,16px);
+  background:#1c2422;color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>夕阳老根</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#collection">老桩图鉴</a></li>
+        <li><a href="#craft">造型工艺</a></li>
+        <li><a href="#care">养护指南</a></li>
+        <li><a href="#voices">园主评价</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">欢迎来园</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">老桩培育 · 造型设计 · 分季养护</span>
+        <h1 id="heroTitle">夕阳老根，一株老树撑起<em>满院风景</em></h1>
+        <p class="lead">夕阳老根是经过多年地栽养成、枝干苍劲、根盘舒展的精品桩材。我们把时间当作最好的造型师，从选桩、截干、蓄枝到翻盆上景，一步步养成可以久看、耐看的庭院之树。</p>
+        <ul class="hero-tags">
+          <li>黑松老桩</li>
+          <li>黄杨老桩</li>
+          <li>榆树老桩</li>
+          <li>枫树老桩</li>
+          <li>庭园地栽</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#collection">浏览老桩图鉴</a>
+          <a class="btn btn-ghost" href="#care">查看养护要点</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1000&q=70" alt="夕阳老根庭院中一株枝干苍劲的老桩盆景，斜阳照在绿叶上" loading="eager" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" aria-label="品牌数据">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>26</b><span>年地栽养成经验</span></div>
+        <div class="stat"><b>1800+</b><span>在园夕阳老根素材</span></div>
+        <div class="stat"><b>4600+</b><span>位园主选择我们</span></div>
+        <div class="stat"><b>96%</b><span>成活回访满意率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=900&q=70" alt="夕阳老根苗圃里成排培育的老桩苗木，棚架间透出午后光线" loading="lazy" width="900" height="720">
+      </div>
+      <div>
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="aboutTitle">从一片苗圃开始，把夕阳老根做成可传家的事</h2>
+        <p>我们的培育基地坐落在丘陵向阳坡面，土壤疏松透气，昼夜温差明显，正适合夕阳老根积累干性。所有桩材均采用地栽慢养，不催长、不嫁接速成，让根盘自然盘曲、主枝自然下行，形成耐看的老气。</p>
+        <p>一株合格的夕阳老根往往要经历七八年乃至十几年的养成：前三年放任根系扩张，中期截干定势，后期逐年蟠扎细剪。我们坚持留下生长痕迹，因为老桩的价值不在于光滑，而在于每一处断口与老皮之间的对比。</p>
+        <ul class="fact-list">
+          <li><b>选桩</b><span>看根盘是否四面有力、根颈是否粗壮、主枝走向是否留有造型余地。</span></li>
+          <li><b>定势</b><span>依据桩材原有姿态决定直干、斜干、临水或悬根，不做违背天性的弯折。</span></li>
+          <li><b>慢养</b><span>每年只在春秋两季动手，其余时间交给阳光与雨水，让树自己说话。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="collection" aria-labelledby="collectionTitle">
+    <div class="wrap">
+      <span class="eyebrow">老桩图鉴</span>
+      <h2 id="collectionTitle">品类齐全的夕阳老根素材，可按树种与用途筛选</h2>
+      <p style="max-width:62em;color:var(--ink-2);">下面展示的是常年在园的代表性夕阳老根。你可以用标签筛选树种，也可以在搜索框里输入“松”“黄杨”“临水”“地栽”等词快速定位。每一株的干径、冠幅与建议场景都在卡片中标注清楚，便于上门看桩前先做功课。</p>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="按树种与用途筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="松" type="button">松类</button>
+          <button class="chip" data-filter="黄杨" type="button">黄杨</button>
+          <button class="chip" data-filter="榆树" type="button">榆树</button>
+          <button class="chip" data-filter="枫" type="button">枫类</button>
+          <button class="chip" data-filter="地栽" type="button">地栽大树</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜索树种、造型或场景" aria-label="搜索夕阳老根素材">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-tags="松 临水 地栽">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512428813834-c702c7702b78?auto=format&fit=crop&w=800&q=70" alt="夕阳老根黑松老桩，主干微倾呈临水姿态，针叶聚于枝端" loading="lazy" width="800" height="500">
+            <span class="card-badge">临水式</span>
+          </div>
+          <div class="card-body">
+            <h3>黑松临水老桩</h3>
+            <p>干径约 14 厘米，斜干临水姿态，枝片层次分明。适合置于水景池畔或大门两侧，四季常青，老皮龟裂显岁月感。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="黄杨 直干 小品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=800&q=70" alt="夕阳老根黄杨小品老桩，细密翠绿叶片覆盖虬曲主干" loading="lazy" width="800" height="500">
+            <span class="card-badge">小品盆栽</span>
+          </div>
+          <div class="card-body">
+            <h3>黄杨直干小品</h3>
+            <p>干径 8 厘米，矮壮直干，叶细枝密。适合案头、露台与茶室角隅，耐修剪、复芽快，是入门玩家最易上手的老桩之一。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="榆树 斜干 中景">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509587584298-0f3b3a3a1797?auto=format&fit=crop&w=800&q=70" alt="夕阳老根榆树斜干老桩，主干苍劲斜出，秋叶稀疏挂在枝头" loading="lazy" width="800" height="500">
+            <span class="card-badge">斜干式</span>
+          </div>
+          <div class="card-body">
+            <h3>榆树苍皮斜干</h3>
+            <p>干径 11 厘米，树皮纵裂如老山之脊。榆树萌发力强，剪后出新枝快，适合搭配青石与苔藓做中景主树。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">143</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="枫 红叶 小品">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508261303786-8571a4c4a1b0?auto=format&fit=crop&w=800&q=70" alt="夕阳老根三角枫老桩，秋季叶片转为橙红色，枝干弯曲有致" loading="lazy" width="800" height="500">
+            <span class="card-badge">秋色观叶</span>
+          </div>
+          <div class="card-body">
+            <h3>三角枫秋红老桩</h3>
+            <p>干径 9 厘米，桩体老健。春叶新绿、秋叶转红，一年两赏。适合有院墙遮挡、光照充足的小庭院。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">112</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="松 地栽 大树">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=70" alt="夕阳老根地栽黑松大树，粗壮主干挺拔，阳光从针叶间穿过" loading="lazy" width="800" height="500">
+            <span class="card-badge">地栽主景</span>
+          </div>
+          <div class="card-body">
+            <h3>地栽黑松大树</h3>
+            <p>干径 22 厘米，冠幅约 3.2 米。地栽不下盆，直接起球移栽，适合别墅前庭或园路转角做主景树。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">187</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="黄杨 地栽 造型">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523531294919-4bcd7c65e216?auto=format&fit=crop&w=800&q=70" alt="夕阳老根黄杨造型老桩，修剪成云片状枝层，绿叶密集" loading="lazy" width="800" height="500">
+            <span class="card-badge">云片造型</span>
+          </div>
+          <div class="card-body">
+            <h3>黄杨云片造型桩</h3>
+            <p>干径 13 厘米，三层云片结构，枝托均匀。常年常绿，适合中式院落月洞门旁对植，与白墙构成干净画面。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">131</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="emptyTip" class="empty-tip" hidden>没有找到匹配的夕阳老根素材，换个关键词试试，例如“松”“黄杨”“地栽”。</p>
+    </div>
+  </section>
+
+  <section class="section" id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <span class="eyebrow">造型工艺</span>
+      <h2 id="craftTitle">一株夕阳老根的四年，我们这样一步步做出来</h2>
+      <p style="max-width:62em;color:var(--ink-2);">造型并非把树掰成我们想要的样子，而是读懂了它的生长趋势之后，顺着那股劲往前推一把。下面四个阶段，是我们在每个春秋两季都会重复的工作。</p>
+      <div class="steps">
+        <div class="step">
+          <h3>控根养盘</h3>
+          <p>选好桩体后先控水控肥，引导侧根向四周铺展，形成四面根盘；此时不剪大枝，保留足够叶面积供养根系。</p>
+        </div>
+        <div class="step">
+          <h3>截干定势</h3>
+          <p>在休眠期选定干身高度与走向，一次截到位，断面涂封口剂。截口选在隐芽上方，保证新枝朝预定方向生长。</p>
+        </div>
+        <div class="step">
+          <h3>蟠扎蓄枝</h3>
+          <p>用铝线或棕丝定型，分三到四段完成主枝与枝托。每轮蓄枝后即解线，避免勒伤形成难看的环痕。</p>
+        </div>
+        <div class="step">
+          <h3>上景翻盆</h3>
+          <p>根盘成熟后上景盆或起球地栽，调整观赏面与倾斜角，最后铺苔补石，让整株夕阳老根画面完整。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="care" aria-labelledby="careTitle">
+    <div class="wrap">
+      <span class="eyebrow">养护指南</span>
+      <h2 id="careTitle">夕阳老根到家之后，最常见的问题都在这里</h2>
+      <div class="faq" id="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">刚移栽的夕阳老根多久能恢复？</button>
+          <div class="faq-a"><p>起球移栽后先在半阴通风处缓苗约三到四周，期间保持土壤微润不积水。地栽大树根系恢复较慢，一般需要一个完整生长季才见新梢明显增长。缓苗期内不要施肥，也不要频繁挪动位置，避免反复断根。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">老桩每年什么时候剪枝最合适？</button>
+          <div class="faq-a"><p>落叶树类在落叶后至萌芽前的休眠期做结构修剪最保险；松类则在春末新梢伸长但针叶尚未完全展开时摘心打顶，秋季再做一次整理。黄杨萌发力强，全年可做轻剪，但重剪建议放在春季回暖后进行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">盆养夕阳老根冬天要搬进屋吗？</button>
+          <div class="faq-a"><p>耐寒树种如黑松、榆树、三角枫在短暂零下环境可露地越冬，但盆土浅、根系裸露较多时要垫高盆底防冻，并适当遮风。南方城市一般只需移到朝南墙角；若连续低于零下五度，建议将整盆移入室内明亮处。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">老皮开裂、局部枯枝需要处理吗？</button>
+          <div class="faq-a"><p>老皮龟裂属于正常木质老化，反而增加夕阳老根的观赏价值，不必处理。但若某个枝托出现回枯，需要沿断口下方新枝处回剪，清理枯死部分并检查是否积水烂根。枯枝若在一根主枝上连续出现，多半是根区透气不良，应换土或松土补水。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">地栽大树和盆栽小品该怎么选？</button>
+          <div class="faq-a"><p>庭院空间大、希望一株成景，选干径十五厘米以上的地栽大树，起球栽下后基本不用进盆；露台与案头空间有限，选干径八到十厘米的小品更易管理。两者养护逻辑一致，区别在于盆栽需要更频繁检查盆土湿度与根系空间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <span class="eyebrow">园主评价</span>
+      <h2 id="voicesTitle">来自各地园主的真实回访</h2>
+      <div class="quotes">
+        <div class="quote">
+          <p>“前庭那株黑松临水老桩栽下第二年就稳住了，斜干对着水池，冬天落雪也别有味道。师傅回访时只问了一句土干不干，就把水控得刚刚好。”</p>
+          <footer><span class="avatar">陈</span>陈先生 · 苏州</footer>
+        </div>
+        <div class="quote">
+          <p>“第一次养夕阳老根，选的是黄杨小品，叶细好剪，放在阳台角落不占地方。按养护单上的节奏浇水，一年下来新枝密了不少。”</p>
+          <footer><span class="avatar">林</span>林女士 · 杭州</footer>
+        </div>
+        <div class="quote">
+          <p>“三角枫的秋色比照片还浓，10月里红得透亮。选桩时看了几株，最后定了这株斜干，现在成了园路转角最显眼的一棵。”</p>
+          <footer><span class="avatar">周</span>周先生 · 成都</footer>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2 id="contactTitle">预约来园看桩，或先领一份养护日历</h2>
+          <p>留一个联系方式，我们会把当年春秋两季的操作时点整理好发给你，包含摘心、换盆、施肥与防冻提醒。需要上门看桩、送货起球，也可以直接说明。</p>
+        </div>
+        <form class="subscribe" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入邮箱，例如 name@example.com" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅养护日历</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>夕阳老根</h3>
+        <p>专注夕阳老根与老桩盆景培育，从地栽养成到造型上景，提供选桩建议、材料配套与长年养护回访。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#collection">老桩图鉴</a></li>
+          <li><a href="#craft">造型工艺</a></li>
+          <li><a href="#care">养护指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与来访</h3>
+        <ul>
+          <li>咨询热线：400-820-6698</li>
+          <li>苗圃地址：丘陵向阳坡基地（预约制开放）</li>
+          <li>开放时间：每日 9:00 - 17:30</li>
+          <li>邮箱：hello@xiyanglaogen.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 夕阳老根 · 老桩盆景苗木培育基地</span>
+      <span>本页关键词：夕阳老根 · 老桩盆景 · 造型树</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-bar" aria-label="快捷操作">
+  <button class="float-btn" id="shareBtn" type="button" title="复制本页链接" aria-label="复制本页链接">链</button>
+  <button class="float-btn" id="toTop" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 900){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      siteNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.textContent + ' ' + (card.querySelector('img') ? card.querySelector('img').alt : '')).toLowerCase();
+      var okTag = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var okQuery = !currentQuery || text.indexOf(currentQuery.toLowerCase()) !== -1;
+      var ok = okTag && okQuery;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.hidden = shown > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = searchInput.value.trim();
+    applyFilter();
+    if(currentQuery){
+      showToast('已按“' + currentQuery + '”筛选夕阳老根素材');
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    currentQuery = searchInput.value.trim();
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(v)){
+      formMsg.textContent = '请填写有效的邮箱地址，方便我们发送养护日历。';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '已收到，养护日历将在两个工作日内发送到你的邮箱。';
+    subEmail.value = '';
+    showToast('订阅成功，请注意查收邮件');
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "夕阳老根",
+  "alternateName": "夕阳老根老桩盆景培育基地",
+  "url": "https://www.xiyanglaogen.example/",
+  "description": "夕阳老根专注老桩盆景苗木培育与造型，提供黑松、黄杨、榆树等多品种夕阳老根素材，附养护指南与上门造型服务。",
+  "foundingDate": "2000",
+  "areaServed": "中国大陆",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "400-820-6698",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"]
+  },
+  "makesOffer": {
+    "@type": "Offer",
+    "itemOffered": {
+      "@type": "Product",
+      "name": "夕阳老根老桩盆景苗木",
+      "category": "盆景老桩苗木"
+    }
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "夕阳老根",
+  "url": "https://www.xiyanglaogen.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xiyanglaogen.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
